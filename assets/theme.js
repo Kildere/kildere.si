@@ -10,12 +10,9 @@
 
   function aplicar(tema) {
     root.setAttribute("data-theme", tema);
-    var b = document.querySelector(".theme");
-    if (b) {
-      var escuro = tema === "dark";
-      b.setAttribute("aria-pressed", String(escuro));
-      b.setAttribute("aria-label", escuro ? "Mudar para tema claro" : "Mudar para tema escuro");
-      b.title = b.getAttribute("aria-label");
+    var bs = document.querySelectorAll(".themes button[data-t]");
+    for (var i = 0; i < bs.length; i++) {
+      bs[i].setAttribute("aria-pressed", String(bs[i].getAttribute("data-t") === tema));
     }
   }
 
@@ -26,13 +23,14 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    var b = document.querySelector(".theme");
-    if (!b) return;
     aplicar(root.getAttribute("data-theme"));
-    b.addEventListener("click", function () {
-      var novo = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      guardar(novo);
-      aplicar(novo);
-    });
+    var bs = document.querySelectorAll(".themes button[data-t]");
+    for (var i = 0; i < bs.length; i++) {
+      bs[i].addEventListener("click", function () {
+        var t = this.getAttribute("data-t");
+        guardar(t);
+        aplicar(t);
+      });
+    }
   });
 })();
