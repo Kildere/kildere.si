@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SisCPAD: gestão documental sem correspondência falsa · Kildere Sobral Irineu</title>
+<meta name="claude:search" content="Site profissional de Kildere Sobral Irineu, desenvolvedor de sistemas para a gestão pública em João Pessoa. Mostra casos de sistemas construídos a partir de normas, competências, trajetória, currículo, artigos e uma demonstração interativa de triagem de dados. Portfólio com fundo branco, faixas azul-cobalto e títulos serifados.">
+<meta name="description" content="Pipeline de dados e aplicação para a Comissão de Avaliação de Documentos: extrai o decreto do Diário Oficial, cruza com o levantamento das unidades e coleta o que falta.">
+<link rel="canonical" href="https://www.kildere.si/projetos/siscpad/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="SisCPAD: gestão documental sem correspondência falsa · Kildere Sobral Irineu"><meta property="og:description" content="Pipeline de dados e aplicação para a Comissão de Avaliação de Documentos: extrai o decreto do Diário Oficial, cruza com o levantamento das unidades e coleta o que falta.">
+<meta property="og:url" content="https://www.kildere.si/projetos/siscpad/"><meta name="author" content="Kildere Sobral Irineu">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "name": "SisCPAD: gestão documental sem correspondência falsa", "description": "Pipeline de dados e aplicação para a Comissão de Avaliação de Documentos: extrai o decreto do Diário Oficial, cruza com o levantamento das unidades e coleta o que falta.", "inLanguage": "pt-BR", "url": "https://www.kildere.si/projetos/siscpad/", "author": {"@id": "https://www.kildere.si/#kildere"}, "keywords": "Python, pdfplumber, Apps Script, Testes"}, {"@type": "Person", "@id": "https://www.kildere.si/#kildere", "name": "Kildere Sobral Irineu", "url": "https://www.kildere.si/", "jobTitle": "Analista e desenvolvedor de sistemas e IA aplicada", "description": "Transforma norma, processo e dado público em sistemas para a gestão pública e a educação na Paraíba.", "address": {"@type": "PostalAddress", "addressLocality": "João Pessoa", "addressRegion": "PB", "addressCountry": "BR"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Centro Universitário de João Pessoa (Unipê)"}, {"@type": "CollegeOrUniversity", "name": "Faculdade Estácio de João Pessoa"}], "knowsAbout": ["Desenvolvimento de sistemas", "Requisitos a partir de normas", "Engenharia de dados", "Google Apps Script", "Django", "PostgreSQL", "Python", "Assistentes de IA", "Gestão pública", "LGPD"], "sameAs": ["https://www.linkedin.com/in/kilderesobralirineu/", "http://lattes.cnpq.br/3038276594195727"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../../index.html">kildere<span>.si</span></a>
+<nav class="nav" aria-label="Principal"><a href="../../projetos/index.html" aria-current=page>Projetos</a><a href="../../competencias/index.html">Competências</a><a href="../../sobre/index.html">Sobre</a><a href="../../curriculo/index.html">Currículo</a><a href="../../artigos/index.html">Artigos</a><a href="https://www.linkedin.com/in/kilderesobralirineu/" rel="me">LinkedIn</a></nav>
+</div></header>
+<main id="conteudo">
+
+<section><div class="wrap">
+<p class="kicker"><a href="../../projetos/index.html">Projetos</a></p>
+<span class="badge st-uso">Em uso</span>
+<h1 style="max-width:22ch">SisCPAD: gestão documental sem correspondência falsa</h1>
+<p class="lead" style="max-width:60ch">Como construir a tabela de temporalidade de um órgão quando as fontes não conversam e 181 de 208 unidades não responderam?</p>
+<div class="meta"><div><span class=mono>Papel</span><span>Pipeline de dados e aplicação, sozinho</span></div><div><span class=mono>Pilha</span><span>Python · pdfplumber · openpyxl · Apps Script</span></div><div><span class=mono>Escala</span><span>208 unidades · 1.948 tipologias</span></div><div><span class=mono>Qualidade</span><span>13 testes de integridade · 17 arquivos de teste</span></div></div>
+<div class="article">
+<h2>O problema</h2>
+<p>A Comissão precisava do Plano de Classificação e da Tabela de Temporalidade da Secretaria. As fontes eram um decreto publicado em PDF de duas colunas, planilhas exportadas por unidades diferentes com layouts diferentes e um organograma em que a mesma sigla se repete até 16 vezes. E 181 das 208 unidades não tinham respondido nada; planilha por e-mail não resolvia.</p>
+<h2>O achado que definiu o método</h2>
+<p>A referência externa disponível era de atividade-fim. Mas 94 dos 118 registros internos eram atividade-meio. Cruzar tudo contra ela produziria correspondência falsa, em silêncio, na maioria das linhas. Por isso o cruzamento tem dois eixos.</p>
+<h2>O que eu fiz</h2>
+<ul>
+<li><b>Pipeline em Python</b> que extrai do Diário Oficial 1.948 tipologias, repara o texto quebrado do PDF e deriva a hierarquia do próprio código. Os 44 prazos ilegíveis ficaram marcados com a página, sem chute.</li>
+<li><b>Chave estável</b> para as 208 unidades, gerada por hash, com teste que aborta se houver colisão.</li>
+<li><b>Leitura pelo nome do cabeçalho</b>, não pela posição, para juntar planilhas de cinco formatos diferentes.</li>
+<li><b>13 testes de integridade</b>: se a base não fecha, nada é gravado.</li>
+<li><b>SisCPAD</b>, a aplicação: a unidade com levantamento valida, a sem levantamento preenche, na mesma tela. A Comissão acompanha, cruza e consolida, com 7 perfis e histórico.</li>
+</ul>
+<blockquote class="quote">Resposta nunca sobrescreve a origem. A ferramenta não presume decisão da Comissão.</blockquote>
+<h2>Dois eixos de cruzamento</h2>
+<div class="eixos">
+<div><b>Atividade-meio</b>Cruzada com o decreto estadual vigente, norma obrigatória para todos os órgãos.</div>
+<div><b>Atividade-fim</b>Cruzada com a referência externa, só como comparação, com grau de correspondência e evidência citada.</div>
+</div>
+<p>O formulário é dirigido por dados: as perguntas vêm de uma aba de configuração, e a Comissão muda o instrumento sem depender do desenvolvedor.</p>
+<h2>Limites</h2><p>Os resultados do cruzamento são preliminares e dependem de deliberação da Comissão e do Arquivo Público. A extração em massa do sistema estadual de documentos não foi automatizada.</p>
+
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="next article"><a href="../../projetos/index.html">← Todos os projetos</a><a href="../../projetos/sispafir/index.html">Próximo: SisPAFIR: de uma lei nova a um sistema financeiro →</a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="links">
+<a href="https://www.linkedin.com/in/kilderesobralirineu/" rel="me">LinkedIn</a><a href="http://lattes.cnpq.br/3038276594195727" rel="me">Currículo Lattes</a>
+<a href="mailto:kilderesobral@hotmail.com">kilderesobral@hotmail.com</a><a href="https://wa.me/5583999022201">WhatsApp 83 999022201</a>
+</div>
+<div class="sign">
+<a href="https://www.linkedin.com/in/kilderesobralirineu/">Kildere Sobral Irineu</a>
+<div>Analista e Desenvolvedor de Sistemas - IA</div>
+<div>Administrador de Empresas - MBA Gestão</div>
+<div>Tel / Whatsapp 83 999022201</div>
+</div>
+<small>João Pessoa · Paraíba · Brasil</small>
+</div></footer>
+
+</body>
+</html>

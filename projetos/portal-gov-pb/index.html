@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portal Gov.PB: o Estado legível, com fonte · Kildere Sobral Irineu</title>
+<meta name="claude:search" content="Site profissional de Kildere Sobral Irineu, desenvolvedor de sistemas para a gestão pública em João Pessoa. Mostra casos de sistemas construídos a partir de normas, competências, trajetória, currículo, artigos e uma demonstração interativa de triagem de dados. Portfólio com fundo branco, faixas azul-cobalto e títulos serifados.">
+<meta name="description" content="Protótipo que estrutura 22 órgãos a partir das leis e reúne a folha de 63 órgãos dos dados abertos, com um assistente que responde em português citando a fonte.">
+<link rel="canonical" href="https://www.kildere.si/projetos/portal-gov-pb/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Portal Gov.PB: o Estado legível, com fonte · Kildere Sobral Irineu"><meta property="og:description" content="Protótipo que estrutura 22 órgãos a partir das leis e reúne a folha de 63 órgãos dos dados abertos, com um assistente que responde em português citando a fonte.">
+<meta property="og:url" content="https://www.kildere.si/projetos/portal-gov-pb/"><meta name="author" content="Kildere Sobral Irineu">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "name": "Portal Gov.PB: o Estado legível, com fonte", "description": "Protótipo que estrutura 22 órgãos a partir das leis e reúne a folha de 63 órgãos dos dados abertos, com um assistente que responde em português citando a fonte.", "inLanguage": "pt-BR", "url": "https://www.kildere.si/projetos/portal-gov-pb/", "author": {"@id": "https://www.kildere.si/#kildere"}, "keywords": "Python, JavaScript, Dados abertos, LGPD"}, {"@type": "Person", "@id": "https://www.kildere.si/#kildere", "name": "Kildere Sobral Irineu", "url": "https://www.kildere.si/", "jobTitle": "Analista e desenvolvedor de sistemas e IA aplicada", "description": "Transforma norma, processo e dado público em sistemas para a gestão pública e a educação na Paraíba.", "address": {"@type": "PostalAddress", "addressLocality": "João Pessoa", "addressRegion": "PB", "addressCountry": "BR"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Centro Universitário de João Pessoa (Unipê)"}, {"@type": "CollegeOrUniversity", "name": "Faculdade Estácio de João Pessoa"}], "knowsAbout": ["Desenvolvimento de sistemas", "Requisitos a partir de normas", "Engenharia de dados", "Google Apps Script", "Django", "PostgreSQL", "Python", "Assistentes de IA", "Gestão pública", "LGPD"], "sameAs": ["https://www.linkedin.com/in/kilderesobralirineu/", "http://lattes.cnpq.br/3038276594195727"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../../index.html">kildere<span>.si</span></a>
+<nav class="nav" aria-label="Principal"><a href="../../projetos/index.html" aria-current=page>Projetos</a><a href="../../competencias/index.html">Competências</a><a href="../../sobre/index.html">Sobre</a><a href="../../curriculo/index.html">Currículo</a><a href="../../artigos/index.html">Artigos</a><a href="https://www.linkedin.com/in/kilderesobralirineu/" rel="me">LinkedIn</a></nav>
+</div></header>
+<main id="conteudo">
+
+<section><div class="wrap">
+<p class="kicker"><a href="../../projetos/index.html">Projetos</a></p>
+<span class="badge st-pro">Protótipo · será apresentado</span>
+<h1 style="max-width:22ch">Portal Gov.PB: o Estado legível, com fonte</h1>
+<p class="lead" style="max-width:60ch">Dá para responder em minutos, com fonte, perguntas sobre a estrutura e a folha do Estado que hoje levam dias?</p>
+<div class="meta"><div><span class=mono>Papel</span><span>Método, dados e assistente, sozinho</span></div><div><span class=mono>Pilha</span><span>Python · JavaScript · HTML estático</span></div><div><span class=mono>Escala</span><span>22 órgãos · 1.798 unidades · 63 órgãos na folha</span></div><div><span class=mono>Qualidade</span><span>0 erros de validação · 187 casos de teste</span></div></div>
+<div class="article">
+<h2>O problema</h2>
+<p>A estrutura do Estado existe em lei, mas não em formato utilizável. E as informações para decidir sobre pessoal estão espalhadas entre leis, dados abertos e Diário Oficial: nenhuma equipe consegue cruzá-las inteiras todo mês.</p>
+<h2>O que eu fiz</h2>
+<ul>
+<li><b>Estrutura a partir da norma</b>: 22 órgãos e 1.798 unidades em um vocabulário comum de tipos, com validação automática sem erros. O método virou skill reutilizável por IA.</li>
+<li><b>Folha pelos dados abertos</b>: 63 órgãos e 142,6 mil vínculos, com 12 meses de histórico. Só agregados são guardados, nunca nome, CPF ou matrícula.</li>
+<li><b>Base normativa de pessoal</b> em 373 lotes de pesquisa por cargo, apoiados em 591 fontes oficiais.</li>
+<li><b>Assistente em português sem IA generativa</b>: responde sobre estrutura, folha e limites com a fonte de cada número, marca "a confirmar" o que não tem fonte e tem 187 casos de teste.</li>
+<li><b>Consulta por nome isolada</b>: senha, finalidade declarada, sessão de 30 minutos, bloqueio após 5 tentativas, nada gravado em disco e registro de quem consultou.</li>
+</ul>
+<blockquote class="quote">A IA não substitui quem decide: encurta o caminho entre a pergunta e a resposta, e entrega a fonte para conferir.</blockquote>
+<h2>Como o assistente responde — exemplo ilustrativo</h2>
+<div class="chat">
+<p class="q">Quantas gerências operacionais existem na estrutura do Executivo?</p>
+<p class="a">234 gerências operacionais, distribuídas em 22 órgãos.<small>Fonte: leis de estrutura organizacional · base consolidada do Portal</small></p>
+<p class="q">E qual é o prazo para enviar o próximo relatório fiscal?</p>
+<p class="a">Não encontrei essa data nas fontes do Portal. Consulte o calendário oficial.<small>Sem fonte: a resposta não é inventada</small></p>
+</div>
+<h2>Limites</h2><p>Protótipo local, independente e não oficial, que ainda será apresentado. Dez dos 22 órgãos estão com norma parcial, e o conteúdo jurídico não teve revisão profissional.</p>
+
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="next article"><a href="../../projetos/index.html">← Todos os projetos</a><a href="../../projetos/cuidado-neonatal/index.html">Próximo: Assistente de cuidado neonatal: segurança antes do código →</a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="links">
+<a href="https://www.linkedin.com/in/kilderesobralirineu/" rel="me">LinkedIn</a><a href="http://lattes.cnpq.br/3038276594195727" rel="me">Currículo Lattes</a>
+<a href="mailto:kilderesobral@hotmail.com">kilderesobral@hotmail.com</a><a href="https://wa.me/5583999022201">WhatsApp 83 999022201</a>
+</div>
+<div class="sign">
+<a href="https://www.linkedin.com/in/kilderesobralirineu/">Kildere Sobral Irineu</a>
+<div>Analista e Desenvolvedor de Sistemas - IA</div>
+<div>Administrador de Empresas - MBA Gestão</div>
+<div>Tel / Whatsapp 83 999022201</div>
+</div>
+<small>João Pessoa · Paraíba · Brasil</small>
+</div></footer>
+
+</body>
+</html>

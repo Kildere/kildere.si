@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SisPAFIR: de uma lei nova a um sistema financeiro · Kildere Sobral Irineu</title>
+<meta name="claude:search" content="Site profissional de Kildere Sobral Irineu, desenvolvedor de sistemas para a gestão pública em João Pessoa. Mostra casos de sistemas construídos a partir de normas, competências, trajetória, currículo, artigos e uma demonstração interativa de triagem de dados. Portfólio com fundo branco, faixas azul-cobalto e títulos serifados.">
+<meta name="description" content="No dia em que a lei foi aprovada na Assembleia, mapeei 16 artigos em regras e módulos. Em cerca de uma semana, o sistema estava pronto para demonstração.">
+<link rel="canonical" href="https://www.kildere.si/projetos/sispafir/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="SisPAFIR: de uma lei nova a um sistema financeiro · Kildere Sobral Irineu"><meta property="og:description" content="No dia em que a lei foi aprovada na Assembleia, mapeei 16 artigos em regras e módulos. Em cerca de uma semana, o sistema estava pronto para demonstração.">
+<meta property="og:url" content="https://www.kildere.si/projetos/sispafir/"><meta name="author" content="Kildere Sobral Irineu">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "name": "SisPAFIR: de uma lei nova a um sistema financeiro", "description": "No dia em que a lei foi aprovada na Assembleia, mapeei 16 artigos em regras e módulos. Em cerca de uma semana, o sistema estava pronto para demonstração.", "inLanguage": "pt-BR", "url": "https://www.kildere.si/projetos/sispafir/", "author": {"@id": "https://www.kildere.si/#kildere"}, "keywords": "Norma em sistema, Apps Script, Máquina de estados"}, {"@type": "Person", "@id": "https://www.kildere.si/#kildere", "name": "Kildere Sobral Irineu", "url": "https://www.kildere.si/", "jobTitle": "Analista e desenvolvedor de sistemas e IA aplicada", "description": "Transforma norma, processo e dado público em sistemas para a gestão pública e a educação na Paraíba.", "address": {"@type": "PostalAddress", "addressLocality": "João Pessoa", "addressRegion": "PB", "addressCountry": "BR"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Centro Universitário de João Pessoa (Unipê)"}, {"@type": "CollegeOrUniversity", "name": "Faculdade Estácio de João Pessoa"}], "knowsAbout": ["Desenvolvimento de sistemas", "Requisitos a partir de normas", "Engenharia de dados", "Google Apps Script", "Django", "PostgreSQL", "Python", "Assistentes de IA", "Gestão pública", "LGPD"], "sameAs": ["https://www.linkedin.com/in/kilderesobralirineu/", "http://lattes.cnpq.br/3038276594195727"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../../index.html">kildere<span>.si</span></a>
+<nav class="nav" aria-label="Principal"><a href="../../projetos/index.html" aria-current=page>Projetos</a><a href="../../competencias/index.html">Competências</a><a href="../../sobre/index.html">Sobre</a><a href="../../curriculo/index.html">Currículo</a><a href="../../artigos/index.html">Artigos</a><a href="https://www.linkedin.com/in/kilderesobralirineu/" rel="me">LinkedIn</a></nav>
+</div></header>
+<main id="conteudo">
+
+<section><div class="wrap">
+<p class="kicker"><a href="../../projetos/index.html">Projetos</a></p>
+<span class="badge st-pro">Pronto para demonstração</span>
+<h1 style="max-width:22ch">SisPAFIR: de uma lei nova a um sistema financeiro</h1>
+<p class="lead" style="max-width:60ch">Como fazer 16 regionais gerirem dinheiro próprio desde o primeiro repasse, antes de existir regulamento?</p>
+<div class="meta"><div><span class=mono>Papel</span><span>Leitura da norma, planejamento e código</span></div><div><span class=mono>Pilha</span><span>Apps Script · Sheets · clasp</span></div><div><span class=mono>Escala</span><span>16 GREs · 7 perfis · 23 abas</span></div><div><span class=mono>Qualidade</span><span>41 testes · manual de 20 capítulos</span></div></div>
+<div class="article">
+<h2>O problema</h2>
+<p>Uma lei aprovada em regime de urgência passou a permitir que as Gerências Regionais recebam e gastem recursos diretamente, por meio de associações, com plano de aplicação, lista de despesas permitidas e vedadas e prestação de contas. Equipes que nunca administraram dinheiro próprio, regras novas e nenhum regulamento ainda.</p>
+<h2>O que eu fiz</h2>
+<p>Tratei o texto do projeto de lei e escrevi o planejamento completo: cada artigo virou regra de negócio, mecanismo de imposição e módulo. Apontei sete riscos na própria norma, como o regime de compras da associação privada e a mistura de custeio e capital. O que a lei ainda não define virou parâmetro, para o regulamento entrar sem reescrever o sistema.</p>
+<h2>A lei cumprida por código</h2>
+<ul>
+<li>Associação sem credenciamento ou com certidão vencida não recebe repasse.</li>
+<li>Sem plano de aplicação aprovado, não se lança despesa.</li>
+<li>Despesa fora das categorias permitidas, ou vedada, é recusada.</li>
+<li>Prestação de contas incompleta não é enviada.</li>
+<li>Cada etapa só avança na ordem prevista e pelo perfil autorizado.</li>
+</ul>
+<h2>Rateio auditável</h2>
+<p>O cálculo da divisão entre as regionais usa pesos por critério, piso opcional e simulação "e se", e cada repasse guarda a memória de cálculo que o gerou.</p>
+<h2>Linha do tempo</h2>
+<ul class="tl">
+<li><span class="ano">Dia 0</span><b>Lei aprovada na Assembleia</b>Texto tratado e planejamento do sistema escrito no mesmo dia.</li>
+<li><span class="ano">Dia 2</span><b>Resumo executivo</b>O que o sistema faz, por que agora, situação atual.</li>
+<li><span class="ano">Dia 6</span><b>Apresentação ao Secretário</b>Sistema funcionando com dados fictícios.</li>
+<li><span class="ano">Dia 7</span><b>Relatório de pendências</b>O que depende do sistema e o que depende de governança.</li>
+<li class="g"><span class="ano">Depois</span><b>Apoio às regionais</b>Modelos de estatuto e de ata para criar as associações.</li>
+</ul>
+<h2>Limites</h2><p>Dados fictícios: aguarda a sanção da lei, o regulamento e decisões de negócio. A versão para produção, com Django, PostgreSQL e login próprio, está projetada, não construída.</p>
+
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="next article"><a href="../../projetos/index.html">← Todos os projetos</a><a href="../../projetos/pee-pb/index.html">Próximo: PEE-PB 2026: o trabalho de uma comissão em um lugar só →</a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="links">
+<a href="https://www.linkedin.com/in/kilderesobralirineu/" rel="me">LinkedIn</a><a href="http://lattes.cnpq.br/3038276594195727" rel="me">Currículo Lattes</a>
+<a href="mailto:kilderesobral@hotmail.com">kilderesobral@hotmail.com</a><a href="https://wa.me/5583999022201">WhatsApp 83 999022201</a>
+</div>
+<div class="sign">
+<a href="https://www.linkedin.com/in/kilderesobralirineu/">Kildere Sobral Irineu</a>
+<div>Analista e Desenvolvedor de Sistemas - IA</div>
+<div>Administrador de Empresas - MBA Gestão</div>
+<div>Tel / Whatsapp 83 999022201</div>
+</div>
+<small>João Pessoa · Paraíba · Brasil</small>
+</div></footer>
+
+</body>
+</html>
