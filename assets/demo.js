@@ -38,7 +38,7 @@
         <td><span class="pill ${achou ? "ok" : "rev"}">${achou ? "Encontrado" : "Revisar"}</span></td></tr>`;
     }).join("");
     if (res) res.textContent = linhas.length
-      ? `${ok} de ${linhas.length} encontrados. ${linhas.length - ok} separados para o analista conferir.`
+      ? `${ok} de ${linhas.length} encontrados. ${linhas.length - ok} ${linhas.length - ok === 1 ? "separado" : "separados"} para o analista conferir.`
       : "Escreva um nome por linha.";
   }
   document.addEventListener("DOMContentLoaded", () => {
