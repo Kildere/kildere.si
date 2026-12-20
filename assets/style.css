@@ -470,3 +470,8 @@ pre.code{font:13.5px/1.55 var(--mono);background:var(--soft);border:1px solid va
 
 .trust-ico.pin{background:var(--accent)}
 .trust-ico.pin{color:#fff}
+
+.also{margin-top:28px;padding:20px 24px;background:var(--soft);border-left:4px solid var(--accent);border-radius:0 12px 12px 0}
+.also .mono{margin:0 0 6px;color:var(--mute)}
+.also p{margin:0}
+.also a{font-weight:700}
