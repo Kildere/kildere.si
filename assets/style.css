@@ -276,3 +276,13 @@ section{padding:clamp(64px,9vw,104px) 0}
 .nav a:hover{background:var(--soft);color:var(--ink);text-decoration-color:var(--brand-ink);text-decoration-thickness:2px}
 .nav a[aria-current=page]{color:var(--brand-ink);font-weight:600;text-decoration-color:var(--brand-ink);text-decoration-thickness:2.5px;background:transparent}
 .nav a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---- v3.5: fundo "rede neural" no topo ---- */
+.hero-sec{position:relative;overflow:hidden}
+.hero-sec>.wrap{position:relative;z-index:1}
+.rede{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse 62% 80% at 78% 50%,#000 30%,transparent 78%);mask-image:radial-gradient(ellipse 62% 80% at 78% 50%,#000 30%,transparent 78%)}
+.rede .l line{stroke:var(--brand-ink);stroke-width:1}
+.rede .n{fill:var(--brand-ink);fill-opacity:.45}
+.rede .h{fill:var(--accent);fill-opacity:.9}
+:root[data-theme=light] .rede .l{opacity:.8}
+@media(max-width:860px){.rede{-webkit-mask-image:linear-gradient(to bottom,transparent 35%,#000 70%);mask-image:linear-gradient(to bottom,transparent 35%,#000 70%);opacity:.7}}
