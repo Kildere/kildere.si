@@ -454,3 +454,16 @@ pre.code{font:13.5px/1.55 var(--mono);background:var(--soft);border:1px solid va
 .foot,.foot a{color:#c9d2f5}
 .foot-col a{color:#dfe5ff}.foot-bar a{color:#c9d2f5}
 @media print{.foot-top,.foot-bar,.foot::before,.foot::after,.views::before,.views::after{display:none}.foot{background:none;color:#000}.views{background:none;color:#000}.views .odo .d{color:#000;background:none}}
+
+/* página Competências: menu de seções e seção Método */
+.subnav{position:sticky;top:var(--top-h,68px);z-index:4;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.subnav .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}
+.subnav .wrap::-webkit-scrollbar{display:none}
+.subnav a{flex:none;font:600 15px var(--sans);text-decoration:none;color:var(--ink);padding:9px 16px;border-radius:99px;border:1px solid transparent;white-space:nowrap}
+.subnav a:hover{background:var(--soft)}
+.subnav a[aria-current]{background:var(--brand);color:#fff}
+#habilidades,#conhecimentos,#atitudes{scroll-margin-top:calc(var(--top-h,68px) - 11px)}
+#metodo{scroll-margin-top:calc(var(--top-h,68px) - 27px)}
+.comp-metodo{border-top:1px solid var(--line);padding-top:clamp(48px,7vw,88px)}
+.comp-metodo .kicker{margin:0 0 14px}
+.comp-metodo .article>h2{font-size:clamp(32px,4vw,52px);margin-bottom:.5em}

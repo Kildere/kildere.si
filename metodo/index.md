@@ -1,6 +1,6 @@
 # Apps Script com engenharia de software e IA no código
 
-Autor: Kildere Sobral Irineu · https://www.kildere.si/metodo/ · atualizado em 2026-12-20
+Autor: Kildere Sobral Irineu · https://www.kildere.si/competencias/#metodo · atualizado em 2026-12-20
 
 Desenvolvo e mantenho sistemas em Google Apps Script com o código fora do editor do Google. O projeto fica numa pasta local, sincronizado pelo clasp e versionado em Git, e agentes de IA (Claude Code e Codex) criam, corrigem e ajustam o código direto no projeto, sob regras que eu escrevo. Homologação e produção são separadas, e a produção só recebe mudança com decisão humana.
 
