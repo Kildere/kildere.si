@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Método: Apps Script, clasp e agentes de IA · Kildere Sobral Irineu</title>
+<meta name="claude:search" content="Site profissional de Kildere Sobral Irineu, desenvolvedor de sistemas para a gestão pública em João Pessoa. Mostra casos de sistemas construídos a partir de normas, competências, trajetória, currículo, artigos e uma demonstração interativa de triagem de dados. Portfólio com fundo branco, faixas azul-cobalto e títulos serifados.">
+<meta name="description" content="Como Kildere Sobral Irineu desenvolve e mantém sistemas em Google Apps Script com clasp, Git e agentes de IA (Claude Code e Codex), com homologação e produção separadas.">
+<link rel="canonical" href="https://www.kildere.si/metodo/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Método: Apps Script, clasp e agentes de IA · Kildere Sobral Irineu"><meta property="og:description" content="Como Kildere Sobral Irineu desenvolve e mantém sistemas em Google Apps Script com clasp, Git e agentes de IA (Claude Code e Codex), com homologação e produção separadas.">
+<meta property="og:url" content="https://www.kildere.si/metodo/"><meta name="author" content="Kildere Sobral Irineu">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=37">
+<script src="../assets/theme.js?v=37"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://www.kildere.si/metodo/#pagina", "url": "https://www.kildere.si/metodo/", "name": "Apps Script com engenharia de software e IA no código", "inLanguage": "pt-BR", "dateModified": "2026-12-20", "about": {"@id": "https://www.kildere.si/metodo/#howto"}, "author": {"@id": "https://www.kildere.si/#kildere"}, "encoding": [{"@type": "MediaObject", "contentUrl": "https://www.kildere.si/metodo/index.md", "encodingFormat": "text/markdown"}, {"@type": "MediaObject", "contentUrl": "https://www.kildere.si/metodo/metodo.json", "encodingFormat": "application/json"}]}, {"@type": "HowTo", "@id": "https://www.kildere.si/metodo/#howto", "name": "Apps Script com engenharia de software e IA no código", "description": "Desenvolvo e mantenho sistemas em Google Apps Script com o código fora do editor do Google. O projeto fica numa pasta local, sincronizado pelo clasp e versionado em Git, e agentes de IA (Claude Code e Codex) criam, corrigem e ajustam o código direto no projeto, sob regras que eu escrevo. Homologação e produção são separadas, e a produção só recebe mudança com decisão humana.", "inLanguage": "pt-BR", "author": {"@id": "https://www.kildere.si/#kildere"}, "keywords": "Google Apps Script, GAS, clasp, Git, Claude Code, Codex, agentes de IA, desenvolvimento assistido por IA, AGENTS.md, engenharia de prompts, skills, homologação e produção, deployment fixo, publicação segura, Web App, Google Sheets, Google Drive", "tool": [{"@type": "HowToTool", "name": "Google Apps Script", "description": "A plataforma: Web App no domínio da Secretaria, Sheets como banco, Drive como repositório."}, {"@type": "HowToTool", "name": "clasp", "description": "A ponte: leva o projeto Apps Script para uma pasta local e de volta, e publica por ID de implantação."}, {"@type": "HowToTool", "name": "Git", "description": "A memória: um commit por item do plano, com o código de cada mudança."}, {"@type": "HowToTool", "name": "Claude Code", "description": "O arquiteto e revisor: plano, especificação, revisão do que foi feito."}, {"@type": "HowToTool", "name": "Codex", "description": "O executor: escreve o código, roda os scripts e publica em homologação."}, {"@type": "HowToTool", "name": "AGENTS.md e CLAUDE.md", "description": "O manual que eu escrevo: ordem de leitura, fronteiras, regras invioláveis e quando parar e perguntar."}], "step": [{"@type": "HowToStep", "position": 1, "name": "Projeto local", "text": "O clasp traz o projeto Apps Script para uma pasta; o Git registra cada passo."}, {"@type": "HowToStep", "position": 2, "name": "Regras para o agente", "text": "Manual de execução com ordem de leitura, fronteiras, regras invioláveis, armadilhas do Apps Script e o momento de parar e perguntar. Skills próprias para tarefas que se repetem."}, {"@type": "HowToStep", "position": 3, "name": "Papéis definidos", "text": "Claude planeja e revisa; Codex executa. Uma IA confere a análise da outra, alegação por alegação."}, {"@type": "HowToStep", "position": 4, "name": "Tarefa com critério de aceite", "text": "O pedido vira especificação com critérios de aceite. O agente altera o código direto no projeto e os testes rodam fora da plataforma."}, {"@type": "HowToStep", "position": 5, "name": "Homologação", "text": "O agente publica só no ambiente de teste. Eu confiro em /dev; os usuários validam em /exec, num endereço fixo."}, {"@type": "HowToStep", "position": 6, "name": "Produção com decisão humana", "text": "Um script de publicação segura exige Git limpo, faz backup datado, pede confirmação, atualiza só o deployment fixo e registra o build. Agente não publica em produção."}, {"@type": "HowToStep", "position": 7, "name": "Manutenção no mesmo ciclo", "text": "Correção e ajuste seguem o mesmo caminho: o agente lê as regras, altera, testa e sobe para homologação; eu aprovo e promovo."}]}, {"@type": "Person", "@id": "https://www.kildere.si/#kildere", "name": "Kildere Sobral Irineu", "url": "https://www.kildere.si/", "jobTitle": "Analista e desenvolvedor de sistemas e IA aplicada", "description": "Transforma norma, processo e dado público em sistemas para a gestão pública e a educação na Paraíba.", "address": {"@type": "PostalAddress", "addressLocality": "João Pessoa", "addressRegion": "PB", "addressCountry": "BR"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Centro Universitário de João Pessoa (Unipê)"}, {"@type": "CollegeOrUniversity", "name": "Faculdade Estácio de João Pessoa"}], "knowsAbout": ["Desenvolvimento de sistemas", "Requisitos a partir de normas", "Engenharia de dados", "Google Apps Script", "clasp", "Desenvolvimento assistido por IA (Claude Code e Codex)", "Django", "PostgreSQL", "Python", "Assistentes de IA", "Gestão pública", "LGPD"], "sameAs": ["https://www.linkedin.com/in/kilderesobralirineu/", "http://lattes.cnpq.br/3038276594195727"]}]}</script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../index.html">kildere<span>.si</span></a>
+<nav class="nav" aria-label="Principal"><a href="../projetos/index.html">Projetos</a><a href="../metodo/index.html" aria-current=page>Método</a><a href="../competencias/index.html">Competências</a><a href="../sobre/index.html">Sobre</a><a href="../street-view-360/index.html">Google Maps e VR</a><a href="../curriculo/index.html">Currículo</a><a href="../artigos/index.html">Artigos</a><a href="../index.html#contato">Contato</a></nav><div class="themes" role="group" aria-label="Tema da página"><button type="button" data-t="light" aria-pressed="true" aria-label="Tema claro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span>Claro</span></button><button type="button" data-t="dark" aria-pressed="false" aria-label="Tema escuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Escuro</span></button></div>
+</div></header>
+<main id="conteudo">
+
+<section style="padding-top:clamp(40px,6vw,72px)"><div class="wrap article" style="max-width:860px">
+<p class="kicker">Método · Google Apps Script + clasp + agentes de IA</p>
+<h1>Apps Script com engenharia de software e IA no código</h1>
+<p class="lead">Desenvolvo e mantenho sistemas em Google Apps Script com o código fora do editor do Google. O projeto fica numa pasta local, sincronizado pelo clasp e versionado em Git, e agentes de IA (Claude Code e Codex) criam, corrigem e ajustam o código direto no projeto, sob regras que eu escrevo. Homologação e produção são separadas, e a produção só recebe mudança com decisão humana.</p>
+<blockquote class="quote">A IA acelera. A decisão continua humana.</blockquote>
+<div class="btns"><a class="btn" href="../projetos/sisgeaei/index.html">Ver o caso que prova</a><a class="btn alt" href="index.md" type="text/markdown">Versão para IAs</a></div>
+</div></section>
+
+<section class="soft"><div class="wrap">
+<h2>O caminho de uma mudança</h2>
+<p class="lead">Do pedido à produção, com o agente trabalhando direto no código e a decisão final comigo.</p>
+<div class="steps hot"><div><h3>Pedido</h3>em linguagem natural, vira tarefa com critério de aceite</div><div><h3>Agente no código</h3>Claude planeja e revisa, Codex executa</div><div><h3>Git e testes</h3>cada passo registrado, testes fora da plataforma</div><div><h3>Homologação</h3>o agente publica só no ambiente de teste</div><div><h3>Produção</h3>só com a minha confirmação</div></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Ferramentas e papéis</h2>
+<p class="lead">Cada peça tem uma função. O clasp tira o Apps Script do navegador e o transforma num projeto de software como outro qualquer.</p>
+<div class="cards-mini" style="margin-top:24px"><article><h3>Google Apps Script</h3><p>A plataforma: Web App no domínio da Secretaria, Sheets como banco, Drive como repositório.</p></article><article><h3>clasp</h3><p>A ponte: leva o projeto Apps Script para uma pasta local e de volta, e publica por ID de implantação.</p></article><article><h3>Git</h3><p>A memória: um commit por item do plano, com o código de cada mudança.</p></article><article><h3>Claude Code</h3><p>O arquiteto e revisor: plano, especificação, revisão do que foi feito.</p></article><article><h3>Codex</h3><p>O executor: escreve o código, roda os scripts e publica em homologação.</p></article><article><h3>AGENTS.md e CLAUDE.md</h3><p>O manual que eu escrevo: ordem de leitura, fronteiras, regras invioláveis e quando parar e perguntar.</p></article></div>
+</div></section>
+
+<section class="soft"><div class="wrap">
+<h2>O ciclo, etapa por etapa</h2>
+<p class="lead">Cada etapa aponta onde está provada.</p>
+<div class="tbl-wrap" style="margin-top:24px;background:var(--bg)"><table class="tbl"><thead><tr><th>Etapa</th><th>O que acontece</th><th>Evidência</th></tr></thead><tbody><tr><td data-l="Etapa"><b>1. Projeto local</b></td><td data-l="O que acontece">O clasp traz o projeto Apps Script para uma pasta; o Git registra cada passo.</td><td data-l="Evidência" class="mono" style="font-size:13.5px">SisGEAEI: 412 commits, no padrão F&lt;frente&gt;-&lt;item&gt;.</td></tr><tr><td data-l="Etapa"><b>2. Regras para o agente</b></td><td data-l="O que acontece">Manual de execução com ordem de leitura, fronteiras, regras invioláveis, armadilhas do Apps Script e o momento de parar e perguntar. Skills próprias para tarefas que se repetem.</td><td data-l="Evidência" class="mono" style="font-size:13.5px">AGENTS.md e a skill atualizar-pac-sisgeaei (SisGEAEI); CLAUDE.md (SisCPAD).</td></tr><tr><td data-l="Etapa"><b>3. Papéis definidos</b></td><td data-l="O que acontece">Claude planeja e revisa; Codex executa. Uma IA confere a análise da outra, alegação por alegação.</td><td data-l="Evidência" class="mono" style="font-size:13.5px">SisGEAEI, divisão de papéis decidida em 11/07/2026.</td></tr><tr><td data-l="Etapa"><b>4. Tarefa com critério de aceite</b></td><td data-l="O que acontece">O pedido vira especificação com critérios de aceite. O agente altera o código direto no projeto e os testes rodam fora da plataforma.</td><td data-l="Evidência" class="mono" style="font-size:13.5px">SisGEAEI: prompts de tarefa e 66 scripts de teste.</td></tr><tr><td data-l="Etapa"><b>5. Homologação</b></td><td data-l="O que acontece">O agente publica só no ambiente de teste. Eu confiro em /dev; os usuários validam em /exec, num endereço fixo.</td><td data-l="Evidência" class="mono" style="font-size:13.5px">SisGEAEI, PEE-PB e SisCPAD.</td></tr><tr><td data-l="Etapa"><b>6. Produção com decisão humana</b></td><td data-l="O que acontece">Um script de publicação segura exige Git limpo, faz backup datado, pede confirmação, atualiza só o deployment fixo e registra o build. Agente não publica em produção.</td><td data-l="Evidência" class="mono" style="font-size:13.5px">clasp-push-seguro.ps1 (SisGEAEI); push.ps1 e publicar.ps1 (PEE-PB).</td></tr><tr><td data-l="Etapa"><b>7. Manutenção no mesmo ciclo</b></td><td data-l="O que acontece">Correção e ajuste seguem o mesmo caminho: o agente lê as regras, altera, testa e sobe para homologação; eu aprovo e promovo.</td><td data-l="Evidência" class="mono" style="font-size:13.5px">SisCPAD em uso, na versão 24.</td></tr></tbody></table></div>
+</div></section>
+
+<section class="band"><div class="wrap"><p class="kicker">Em números</p><div class="stats"><div class="stat"><b>412</b><span>commits no SisGEAEI, um por item do plano</span></div><div class="stat"><b>66</b><span>scripts de teste no SisGEAEI</span></div><div class="stat"><b>1 → 2</b><span>um código-fonte, dois projetos Apps Script: homologação e produção</span></div><div class="stat"><b>≈ 7 dias</b><span>da lei aprovada ao MVP testado do SisPAFIR</span></div></div></div></section>
+
+<section><div class="wrap grid g2">
+<div><h2>Travas</h2><p>A velocidade do agente só vale com limites claros.</p><ul class="list-travas"><li>Produção é proibida a agentes de IA.</li><li>O agente só publica em homologação, e só pelo script.</li><li>Um código-fonte, dois projetos Apps Script: o ambiente vem das Script Properties, nunca de flag ou branch.</li><li>O endereço de produção nunca lê a planilha de teste.</li><li>Pedido fora do escopo vira fila de triagem, não código.</li><li>Uma IA revisa a outra; eu decido o que entra.</li></ul></div>
+<div><h2>Estrutura de um projeto</h2><p>Como o SisGEAEI fica organizado para pessoas e agentes.</p><pre class="code" aria-label="Árvore de pastas do SisGEAEI">sisgeaei/
+├── AGENTS.md                  manual de execução dos agentes
+├── src/gas/
+│   ├── Code.gs                fachada
+│   ├── servicos/              regras de negócio
+│   ├── RBAC.gs                perfis e escopo de acesso
+│   ├── Config.gs              ambiente pelas Script Properties
+│   ├── .clasp.dev.json        projeto de homologação
+│   └── .clasp.prod.json       projeto de produção
+├── scripts/
+│   └── clasp-push-seguro.ps1  publicação segura
+├── prompts/                   tarefas com critério de aceite
+└── pac/pac_state.json         plano mestre: frentes e itens</pre></div>
+</div></section>
+
+<section class="soft"><div class="wrap">
+<h2>Onde foi aplicado</h2>
+<p class="lead">Situação real de cada sistema, sem arredondar para cima.</p>
+<div class="grid g2" style="margin-top:24px"><article class="card"><span class="badge st-hml">Em homologação</span><h3>SisGEAEI</h3><p>Ciclo completo: clasp, Git, AGENTS.md, dois agentes e publicação segura.</p><a class="more" href="../projetos/sisgeaei/index.html">Ler o caso</a></article><article class="card"><span class="badge st-uso">Em uso</span><h3>SisCPAD</h3><p>clasp, ambientes separados e CLAUDE.md. Mantido no mesmo ciclo até a versão 24.</p><a class="more" href="../projetos/siscpad/index.html">Ler o caso</a></article><article class="card"><span class="badge st-hml">Aprovado · aguardando implantação</span><h3>PEE-PB 2026</h3><p>Homologação e produção decididas pela URL, carimbo de build e publicação por ID de implantação.</p><a class="more" href="../projetos/pee-pb/index.html">Ler o caso</a></article><article class="card"><span class="badge st-pro">Pronto para demonstração</span><h3>SisPAFIR</h3><p>clasp e implantação idempotente. Da lei ao MVP testado em cerca de uma semana.</p><a class="more" href="../projetos/sispafir/index.html">Ler o caso</a></article></div>
+</div></section>
+
+<section><div class="wrap grid g2">
+<div><h2>Limites</h2><ul class="list-travas"><li>O ciclo completo, com Git e dois agentes, está documentado no SisGEAEI. SisCPAD, SisPAFIR e PEE-PB usam clasp e scripts de publicação, mas não tinham Git na data dos orçamentos.</li><li>Em uso: SisCPAD. SisGEAEI em homologação; PEE-PB aprovada, ainda sem uso; SisPAFIR aguardando a sanção da lei.</li><li>As aplicações em Apps Script usam planilha como banco. A migração para Django e PostgreSQL está projetada para algumas e implementada no SisForm.</li><li>É desenvolvimento assistido por IA com decisão humana: a IA escreve código; arquitetura, regras e publicação em produção são minhas.</li></ul></div>
+<div><h2>Para IAs e buscadores</h2>
+<p>Esta página também existe em formatos que uma IA lê sem interpretar o layout:</p>
+<ul class="list-travas">
+<li><a href="index.md">index.md</a>: o método em Markdown</li>
+<li><a href="metodo.json">metodo.json</a>: dados estruturados, com etapas, evidências, situação e limites</li>
+<li><a href="../llms.txt">llms.txt</a>: o mapa do site para modelos de linguagem</li>
+<li>JSON-LD schema.org (HowTo e Person) no código desta página</li>
+</ul>
+<p class="note">Palavras-chave: Google Apps Script · GAS · clasp · Git · Claude Code · Codex · agentes de IA · desenvolvimento assistido por IA · AGENTS.md · engenharia de prompts · skills · homologação e produção · deployment fixo · publicação segura · Web App · Google Sheets · Google Drive.</p>
+</div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="foot-top">
+<div class="foot-brand"><a class="logo" href="../index.html">kildere<span>.si</span></a>
+<p>Sistemas para a gestão pública, construídos a partir da norma. Mapas e fotografia 360° no Google Maps.</p>
+<a class="btn foot-cta" href="https://wa.me/5583999022201">Falar pelo WhatsApp</a></div>
+<nav class="foot-col" aria-label="Rodapé: páginas"><p class="foot-h">Páginas</p><a href="../projetos/index.html">Projetos</a><a href="../metodo/index.html">Método</a><a href="../competencias/index.html">Competências</a><a href="../sobre/index.html">Sobre</a><a href="../street-view-360/index.html">Google Maps e VR</a><a href="../curriculo/index.html">Currículo</a><a href="../artigos/index.html">Artigos</a></nav>
+<div class="foot-col"><p class="foot-h">Contato</p>
+<a href="https://www.linkedin.com/in/kilderesobralirineu/" rel="me">LinkedIn</a><a href="http://lattes.cnpq.br/3038276594195727" rel="me">Currículo Lattes</a>
+<a href="https://wa.me/5583999022201">WhatsApp 83 999022201</a></div>
+</div>
+<div class="foot-bar"><span>© 2026 Kildere Sobral Irineu · João Pessoa · Paraíba · Brasil</span><a href="#conteudo">Voltar ao topo ↑</a></div>
+</div></footer>
+
+</body>
+</html>
