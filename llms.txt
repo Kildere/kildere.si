@@ -10,7 +10,7 @@
 ## Páginas
 
 - [Início](https://www.kildere.si/)
-- [Método: Apps Script, clasp e agentes de IA](https://www.kildere.si/competencias/#metodo)
+- [Método de desenvolvimento: Apps Script, clasp, Git e agentes de IA](https://www.kildere.si/competencias/#metodo)
 - [Projetos](https://www.kildere.si/projetos/)
 - [Competências](https://www.kildere.si/competencias/)
 - [Sobre](https://www.kildere.si/sobre/)

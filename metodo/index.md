@@ -1,4 +1,4 @@
-# Apps Script com engenharia de software e IA no código
+# Método: Apps Script com engenharia de software e IA
 
 Autor: Kildere Sobral Irineu · https://www.kildere.si/competencias/#metodo · atualizado em 2026-12-20
 
