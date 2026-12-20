@@ -3,7 +3,9 @@
 {
   document.documentElement.classList.add("js");
   const dados = JSON.parse(document.getElementById("sv-dados").textContent);
-  const fn = v => v.toLocaleString("pt-BR");
+  const EN = document.documentElement.lang.toLowerCase().indexOf("en") === 0;
+  const T = (pt, en) => EN ? en : pt;
+  const fn = v => v.toLocaleString(EN ? "en-US" : "pt-BR");
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
   let mapa = null;
 
@@ -42,8 +44,8 @@
       const ok = (!est.cat || r.dataset.cat === est.cat) && (!est.cidade || r.dataset.cid === est.cidade) && (!est.q || r.dataset.q.includes(est.q));
       r.hidden = !ok; if (ok) n++;
     });
-    cont.textContent = n + (n === 1 ? " lugar" : " lugares");
-    pill.hidden = !est.cidade; pill.textContent = est.cidade ? "Cidade: " + est.cidade + "  ×" : "";
+    cont.textContent = n + (n === 1 ? T(" lugar", " place") : T(" lugares", " places"));
+    pill.hidden = !est.cidade; pill.textContent = est.cidade ? T("Cidade: ", "City: ") + est.cidade + "  ×" : "";
     marcas.forEach((m, nome) => m.setStyle({fillColor: est.cidade === nome ? accent : cor, weight: est.cidade === nome ? 3 : 2}));
   }
   chips.forEach(c => c.addEventListener("click", () => {
@@ -63,7 +65,7 @@
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'})]),
     satelite: L.layerGroup([
       L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {maxZoom: 18, maxNativeZoom: 17,
-        attribution: 'Imagens &copy; Esri, Maxar, Earthstar Geographics e a comunidade GIS'}),
+        attribution: EN ? 'Imagery &copy; Esri, Maxar, Earthstar Geographics and the GIS community' : 'Imagens &copy; Esri, Maxar, Earthstar Geographics e a comunidade GIS'}),
       L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}", {maxZoom: 18, maxNativeZoom: 13})
     ])
   };
@@ -81,8 +83,8 @@
     options: {position: "topright"},
     onAdd() {
       const box = L.DomUtil.create("div", "mapa-modo leaflet-bar");
-      box.setAttribute("role", "group"); box.setAttribute("aria-label", "Tipo de mapa");
-      [["mapa", "Mapa"], ["satelite", "Satélite"]].forEach(([k, t]) => {
+      box.setAttribute("role", "group"); box.setAttribute("aria-label", T("Tipo de mapa", "Map type"));
+      [["mapa", T("Mapa", "Map")], ["satelite", T("Satélite", "Satellite")]].forEach(([k, t]) => {
         const b = L.DomUtil.create("button", "", box); b.type = "button"; b.textContent = t; b.dataset.modo = k;
         b.addEventListener("click", () => trocar(k)); botoes.push(b);
       });
@@ -94,10 +96,10 @@
   const maxV = Math.max(...dados.cidades.map(c => c.views));
   dados.cidades.forEach(c => {
     const m = L.circleMarker([c.lat, c.lng], {radius: 7 + 24 * Math.sqrt(c.views / maxV), color: "#fff", weight: 2, fillColor: cor, fillOpacity: .78}).addTo(mapa);
-    const qtd = c.vr ? `${c.vr} panoramas 360°` : `${c.itens} fotos`;
+    const qtd = c.vr ? (EN ? `${c.vr} 360° panoramas` : `${c.vr} panoramas 360°`) : (EN ? `${c.itens} photos` : `${c.itens} fotos`);
     m.bindTooltip(`${c.nome} · ${c.uf}`, {direction: "top"});
-    m.bindPopup(`<b>${esc(c.nome)} · ${esc(c.uf)}</b><br>${qtd}<br>${fn(c.views)} visualizações<br>${c.lugares} ${c.lugares === 1 ? "lugar fotografado" : "lugares fotografados"}` +
-      (c.vr ? `<br><button type="button" data-c="${esc(c.nome)}">Ver os panoramas no acervo</button>` : ""));
+    m.bindPopup(`<b>${esc(c.nome)} · ${esc(c.uf)}</b><br>${qtd}<br>${fn(c.views)} ${T("visualizações", "views")}<br>${c.lugares} ${c.lugares === 1 ? T("lugar fotografado", "place photographed") : T("lugares fotografados", "places photographed")}` +
+      (c.vr ? `<br><button type="button" data-c="${esc(c.nome)}">${T("Ver os panoramas no acervo", "See the panoramas in the archive")}</button>` : ""));
     m.on("popupopen", e => {
       const b = e.popup.getElement().querySelector("button");
       if (b) b.onclick = () => { est.cidade = b.dataset.c; filtrar(); mapa.closePopup(); document.getElementById("acervo-t").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"}); };

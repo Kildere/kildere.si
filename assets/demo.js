@@ -21,6 +21,7 @@
     ABREV.forEach(([re, rep]) => { t = t.replace(re, rep + " "); });
     return t.replace(/[^A-Z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
   };
+  const EN = document.documentElement.lang.toLowerCase().indexOf("en") === 0;
   const idx = new Map(CENSO.map(n => [norm(n), n]));
   const esc = s => s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -35,11 +36,11 @@
       const k = norm(l), achou = idx.get(k);
       if (achou) ok++;
       return `<tr><td>${esc(l)}<br><code>${esc(k)}</code></td><td>${achou ? esc(achou) : "—"}</td>
-        <td><span class="pill ${achou ? "ok" : "rev"}">${achou ? "Encontrado" : "Revisar"}</span></td></tr>`;
+        <td><span class="pill ${achou ? "ok" : "rev"}">${achou ? (EN ? "Found" : "Encontrado") : (EN ? "Review" : "Revisar")}</span></td></tr>`;
     }).join("");
     if (res) res.textContent = linhas.length
-      ? `${ok} de ${linhas.length} encontrados. ${linhas.length - ok} ${linhas.length - ok === 1 ? "separado" : "separados"} para o analista conferir.`
-      : "Escreva um nome por linha.";
+      ? (EN ? `${ok} of ${linhas.length} found. ${linhas.length - ok} set aside for the analyst to check.` : `${ok} de ${linhas.length} encontrados. ${linhas.length - ok} ${linhas.length - ok === 1 ? "separado" : "separados"} para o analista conferir.`)
+      : (EN ? "Type one name per line." : "Escreva um nome por linha.");
   }
   document.addEventListener("DOMContentLoaded", () => {
     const b = document.getElementById("demo-rodar");

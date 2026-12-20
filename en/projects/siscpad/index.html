@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SisCPAD: records management without false matches · Kildere Sobral Irineu</title>
+<meta name="claude:search" content="Professional website of Kildere Sobral Irineu, a systems developer for public administration in João Pessoa, Brazil. Shows systems built from regulations, skills, career, resume, articles and an interactive data-screening demo. Portfolio with a white background, cobalt-blue bands and serif headings.">
+<meta name="description" content="Data pipeline and application for the Records Appraisal Commission: extracts the decree from the Official Gazette, matches it against the units' survey and collects what is missing.">
+<link rel="canonical" href="https://www.kildere.si/en/projects/siscpad/">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="SisCPAD: records management without false matches · Kildere Sobral Irineu"><meta property="og:description" content="Data pipeline and application for the Records Appraisal Commission: extracts the decree from the Official Gazette, matches it against the units' survey and collects what is missing.">
+<meta property="og:url" content="https://www.kildere.si/en/projects/siscpad/"><meta name="author" content="Kildere Sobral Irineu">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&display=swap">
+<link rel="stylesheet" href="../../../assets/style.css?v=46">
+<script src="../../../assets/theme.js?v=45"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "name": "SisCPAD: records management without false matches", "description": "Data pipeline and application for the Records Appraisal Commission: extracts the decree from the Official Gazette, matches it against the units' survey and collects what is missing.", "inLanguage": "en-US", "url": "https://www.kildere.si/projetos/siscpad/", "author": {"@id": "https://www.kildere.si/#kildere"}, "keywords": "Python, pdfplumber, Apps Script, Tests"}, {"@type": "Person", "@id": "https://www.kildere.si/#kildere", "name": "Kildere Sobral Irineu", "url": "https://www.kildere.si/", "jobTitle": "Systems analyst and developer, applied AI", "description": "Turns regulations, processes and public data into systems for public administration and education in Paraíba, Brazil.", "address": {"@type": "PostalAddress", "addressLocality": "João Pessoa", "addressRegion": "PB", "addressCountry": "BR"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University Center of João Pessoa (Unipê)"}, {"@type": "CollegeOrUniversity", "name": "Estácio College of João Pessoa"}], "knowsAbout": ["Systems development", "Requirements from regulations", "Data engineering", "Google Apps Script", "Django", "PostgreSQL", "Python", "AI assistants", "Public administration", "LGPD (Brazil's data protection law)"], "sameAs": ["https://www.linkedin.com/in/kilderesobralirineu/", "http://lattes.cnpq.br/3038276594195727"]}]}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://www.kildere.si/projetos/siscpad/"><link rel="alternate" hreflang="en-US" href="https://www.kildere.si/en/projects/siscpad/"><link rel="alternate" hreflang="x-default" href="https://www.kildere.si/projetos/siscpad/"><script src="../../../assets/lang.js?v=46" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="../../index.html">kildere<span>.si</span></a>
+<nav class="nav" aria-label="Main"><a href="../index.html" aria-current=page>Projects</a><a href="../../skills/index.html">Skills</a><a href="../../about/index.html">About</a><a href="../../street-view-360/index.html">Google Maps & VR</a><a href="../../resume/index.html">Resume</a><a href="../../articles/index.html">Articles</a><a href="../../index.html#contato">Contact</a></nav><div class="themes" role="group" aria-label="Page theme"><button type="button" data-t="light" aria-pressed="true" aria-label="Light theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span>Light</span></button><button type="button" data-t="dark" aria-pressed="false" aria-label="Dark theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><span>Dark</span></button></div><a class="lang-sw" href="../../../projetos/siscpad/index.html" hreflang="pt-BR" lang="pt-BR" aria-label="Ver esta página em português" title="Português">PT</a>
+</div></header>
+<main id="conteudo">
+
+<section><div class="wrap">
+<p class="kicker"><a href="../index.html">Projects</a></p>
+<span class="badge st-uso">In use</span>
+<h1 style="max-width:22ch">SisCPAD: records management without false matches</h1>
+<p class="lead" style="max-width:60ch">How do you build an agency's records retention schedule when the sources don't talk to each other and 181 of 208 units did not respond?</p>
+<div class="meta"><div><span class=mono>Role</span><span>Data pipeline and application, solo</span></div><div><span class=mono>Stack</span><span>Python · pdfplumber · openpyxl · Apps Script</span></div><div><span class=mono>Scale</span><span>208 units · 1,948 record types</span></div><div><span class=mono>Quality</span><span>13 integrity tests · 17 test files</span></div></div>
+<div class="article">
+<h2>The problem</h2>
+<p>The Commission needed the Department's Classification Plan and Records Retention Schedule. The sources were a decree published as a two-column PDF, spreadsheets exported by different units in different layouts, and an org chart in which the same acronym repeats up to 16 times. And 181 of the 208 units had not responded at all; spreadsheets by email were not working.</p>
+<h2>The finding that defined the method</h2>
+<p>The external reference available covered core activities. But 94 of the 118 internal records were support activities. Matching everything against it would have produced false matches, silently, in most rows. That is why the matching has two axes.</p>
+<h2>What I did</h2>
+<ul>
+<li><b>Python pipeline</b> that extracts 1,948 record types from the Official Gazette, repairs the PDF's broken text and derives the hierarchy from the code itself. The 44 unreadable retention periods were flagged with their page number, with no guessing.</li>
+<li><b>Stable key</b> for the 208 units, generated by hash, with a test that aborts on any collision.</li>
+<li><b>Reading by header name</b>, not by position, to join spreadsheets in five different formats.</li>
+<li><b>13 integrity tests</b>: if the dataset doesn't add up, nothing is written.</li>
+<li><b>SisCPAD</b>, the application: a unit with a survey validates it, a unit without one fills it in, on the same screen. The Commission follows up, matches and consolidates, with 7 roles and a history.</li>
+</ul>
+<blockquote class="quote">An answer never overwrites the original. The tool does not presume a decision by the Commission.</blockquote>
+<h2>Two matching axes</h2>
+<div class="eixos">
+<div><b>Support activity</b>Matched against the state decree in force, a mandatory rule for all agencies.</div>
+<div><b>Core activity</b>Matched against the external reference, as comparison only, with a match score and cited evidence.</div>
+</div>
+<p>The form is data-driven: the questions come from a configuration tab, and the Commission changes the instrument without depending on the developer.</p>
+<h2>Limits</h2><p>The matching results are preliminary and depend on a decision by the Commission and the Public Archive. Bulk extraction from the state document system was not automated.</p>
+
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="next article"><a href="../index.html">← All projects</a><a href="../sispafir/index.html">Next: SisPAFIR: from a new law to a financial system →</a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="foot-top">
+<div class="foot-brand"><a class="logo" href="../../index.html">kildere<span>.si</span></a>
+<p>Systems for public administration, built from the regulation itself. Maps and 360° photography on Google Maps.</p>
+<a class="btn foot-cta" href="https://wa.me/5583999022201">Message me on WhatsApp</a></div>
+<nav class="foot-col" aria-label="Footer: pages"><p class="foot-h">Pages</p><a href="../index.html">Projects</a><a href="../../skills/index.html">Skills</a><a href="../../about/index.html">About</a><a href="../../street-view-360/index.html">Google Maps & VR</a><a href="../../resume/index.html">Resume</a><a href="../../articles/index.html">Articles</a></nav>
+<div class="foot-col"><p class="foot-h">Contact</p>
+<a href="https://www.linkedin.com/in/kilderesobralirineu/" rel="me">LinkedIn</a><a href="http://lattes.cnpq.br/3038276594195727" rel="me">Lattes CV</a>
+<a href="https://wa.me/5583999022201">WhatsApp +55 83 99902-2201</a></div>
+</div>
+<div class="foot-bar"><span>© 2026 Kildere Sobral Irineu · João Pessoa · Paraíba · Brazil</span><a href="#conteudo">Back to top ↑</a></div>
+</div></footer>
+
+</body>
+</html>
