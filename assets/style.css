@@ -467,3 +467,6 @@ pre.code{font:13.5px/1.55 var(--mono);background:var(--soft);border:1px solid va
 .comp-metodo{border-top:1px solid var(--line);padding-top:clamp(48px,7vw,88px)}
 .comp-metodo .kicker{margin:0 0 14px}
 .comp-metodo .article>h2{font-size:clamp(32px,4vw,52px);margin-bottom:.5em}
+
+.trust-ico.pin{background:var(--accent)}
+.trust-ico.pin{color:#fff}

@@ -90,7 +90,7 @@ Google Apps Script · GAS · clasp · Git · Claude Code · Codex · agentes de 
 ## Contato
 
 - LinkedIn: https://www.linkedin.com/in/kilderesobralirineu/
-- E-mail: kilderesobral@hotmail.com
+- E-mail: kilderesobral@gmail.com
 - WhatsApp: 83 999022201
 
 ---
