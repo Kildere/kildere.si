@@ -1,6 +1,6 @@
 # kildere.si
 
-> Site profissional de Kildere Sobral Irineu (João Pessoa, PB, Brasil): analista e desenvolvedor de sistemas e IA aplicada. Desenvolvedor solo de sistemas para a gestão pública da Paraíba, construídos a partir de normas.
+> Site profissional de Kildere Sobral Irineu (João Pessoa, PB, Brasil): analista e desenvolvedor de sistemas e IA aplicada. Diagnostica problemas e entrega soluções com IA e dados (agentes, pipelines, automações, painéis e sistemas). Desenvolvedor solo de sistemas para a gestão pública da Paraíba, construídos a partir de normas.
 
 ## Método (leia primeiro)
 

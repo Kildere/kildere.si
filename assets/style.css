@@ -555,6 +555,9 @@ pre.code{font:13.5px/1.55 var(--mono);background:var(--soft);border:1px solid va
 @media(max-width:360px){.top{position:static}}
 .band .stat small{color:#e3e8ff}
 
+.skill h4{font-family:var(--serif);font-weight:500;line-height:1.2;letter-spacing:-.01em;margin:0 0 .5em;font-size:22px}
+.grupo{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-ink);margin:40px 0 0}
+
 /* seletor de idioma PT | EN e aviso de primeira visita */
 .lang-sw{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:38px;min-width:46px;margin-left:8px;padding:0 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);font:600 14px var(--sans);letter-spacing:.04em;text-decoration:none}
 .lang-sw:hover{background:var(--ink);color:var(--bg)}

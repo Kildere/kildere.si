@@ -1,6 +1,6 @@
 # kildere.si (English)
 
-> Professional website of Kildere Sobral Irineu (João Pessoa, Paraíba, Brazil): systems analyst and applied-AI developer. Solo developer of systems for public administration in Paraíba, built from regulations. Portuguese original: https://www.kildere.si/llms.txt
+> Professional website of Kildere Sobral Irineu (João Pessoa, Paraíba, Brazil): systems analyst and applied-AI developer. Diagnoses problems and delivers solutions with AI and data (agents, pipelines, automations, dashboards and systems). Solo developer of systems for public administration in Paraíba, built from regulations. Portuguese original: https://www.kildere.si/llms.txt
 
 ## Method (read first)
 
