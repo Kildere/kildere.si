@@ -31,31 +31,15 @@
 <span class="badge st-uso">Executed</span>
 <h1 style="max-width:22ch">Screening of school resource requests</h1>
 <p class="lead" style="max-width:60ch">How do you separate the requests that still need checking?</p>
-<div class="meta"><div><span class=mono>Role</span><span>Script development</span></div><div><span class=mono>Stack</span><span>Python · pandas · openpyxl</span></div><div><span class=mono>Scale</span><span>5,000+ requests · 16 regional offices (GREs)</span></div><div><span class=mono>Decision</span><span>Team analysts</span></div></div>
+<div class="meta"><div><span class=mono>Role</span><span>Routine development</span></div><div><span class=mono>Scale</span><span>5,000+ requests · 16 regional offices (GREs)</span></div><div><span class=mono>Decision</span><span>Team analysts</span></div></div>
 <div class="article">
 <h2>The problem</h2>
 <p>The requests came from the 16 Regional Education Offices. To review each one, the team compared reports against the School Census, and differences in how school names were written — abbreviations, accents, capitalization — blocked the matching.</p>
-<h2>What I did</h2>
-<p>A Python script that standardizes the names, finds the matches and produces separate files: what was found and what needs checking. Each run records what was processed. In one measurement, a batch of about 100 requests took 30 minutes.</p>
+<h2>What I delivered</h2>
+<p>An automation that separates what already has a match from what needs checking, leaving the cases that call for a decision to the analyst. In one measurement, a batch of about 100 appeals took 30 minutes.</p>
 <blockquote class="quote">The automation sorts. The analyst is still the one who decides.</blockquote>
-
 <h2>Limits</h2><p>There is no measured accuracy rate and no formal comparison with manual time. Processed means organized for analysis; the decision was the analysts'.</p>
 <p class="note">Public account: <a href="https://www.linkedin.com/feed/update/urn:li:activity:7469083304886153216/">LinkedIn post</a>,</p>
-</div></div></section>
-<section class="soft"><div class="wrap"><h2>See the logic at work</h2>
-<p class="lead">The screening step standardizes how names are written before matching. Edit the list and see what is found and what goes to the analyst.</p>
-<div class="lab" style="margin-top:24px">
-<div><label for="demo-entrada">Names as they arrive from the regional offices</label>
-<textarea id="demo-entrada" spellcheck="false">E.E. Ipê Amarelo
-Esc. Est. Sol Nascente
-ECIT Serra Branca
-Escola Estadual José de Alencar
-Escola Mar Azul
-ECI Vale do Sabugi</textarea>
-<button id="demo-rodar" type="button">Run the screening</button>
-<p class="note">Fictional data. The demo runs in your browser and sends nothing.</p></div>
-<div class="demo" aria-live="polite"><table><thead><tr><th>Input and standardized key</th><th>School Census</th><th>Screening</th></tr></thead>
-<tbody id="demo-saida"></tbody></table><p class="res" id="demo-resumo"></p></div>
 </div></div></section>
 <section style="padding-top:0"><div class="wrap"><div class="next article"><a href="../">← All projects</a><a href="../native-ai/">Next: AI-native strategy for a company in a regulated sector →</a></div></div></section>
 </main>
@@ -71,6 +55,5 @@ ECI Vale do Sabugi</textarea>
 </div>
 <div class="foot-bar"><span>© 2026 Kildere Sobral Irineu · João Pessoa · Paraíba · Brazil</span><a href="#conteudo">Back to top ↑</a></div>
 </div></footer>
-<script src="../../../assets/demo.js?v=45"></script>
 </body>
 </html>

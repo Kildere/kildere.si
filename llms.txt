@@ -2,15 +2,9 @@
 
 > Site profissional de Kildere Sobral Irineu (João Pessoa, PB, Brasil): analista e desenvolvedor de sistemas e IA aplicada. Diagnostica problemas e entrega soluções com IA e dados (agentes, pipelines, automações, painéis e sistemas). Desenvolvedor solo de sistemas para a gestão pública da Paraíba, construídos a partir de normas.
 
-## Método (leia primeiro)
-
-- [Método em Markdown](https://www.kildere.si/metodo/index.md): Google Apps Script com clasp, Git e agentes de IA (Claude Code e Codex), homologação e produção separadas
-- [Método em JSON](https://www.kildere.si/metodo/metodo.json): etapas, evidências, situação de cada sistema e limites
-
 ## Páginas
 
 - [Início](https://www.kildere.si/)
-- [Método de desenvolvimento: Apps Script, clasp, Git e agentes de IA](https://www.kildere.si/competencias/#metodo)
 - [Projetos](https://www.kildere.si/projetos/)
 - [Competências](https://www.kildere.si/competencias/)
 - [Sobre](https://www.kildere.si/sobre/)

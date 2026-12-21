@@ -31,26 +31,13 @@
 <span class="badge st-est">Em planejamento · parceria de pesquisa</span>
 <h1 style="max-width:22ch">Assistente de cuidado neonatal: segurança antes do código</h1>
 <p class="lead" style="max-width:60ch">Como desenhar um software para UTI neonatal em que um número errado pode causar dano?</p>
-<div class="meta"><div><span class=mono>Papel</span><span>Desenvolvedor do sistema; conteúdo clínico da médica</span></div><div><span class=mono>Fase</span><span>Base de conhecimento e plano prontos</span></div><div><span class=mono>Base</span><span>26 documentos com fonte e grau de confiança</span></div><div><span class=mono>Plano</span><span>33 requisitos · 11 regras invioláveis</span></div></div>
+<div class="meta"><div><span class=mono>Papel</span><span>Desenvolvedor do sistema; conteúdo clínico da médica</span></div><div><span class=mono>Fase</span><span>Requisitos e arquitetura prontos; código não iniciado</span></div></div>
 <div class="article">
 <h2>O problema</h2>
 <p>Na UTI neonatal, cálculos frequentes, prazos e informação dispersa geram erro e consomem tempo da equipe, e o erro de dose é o mais comum. Um software para esse ambiente só é aceitável se for transparente, rastreável e se nunca decidir no lugar do profissional.</p>
-<h2>O que eu fiz antes de escrever código</h2>
-<ul>
-<li><b>Base de conhecimento</b> em 26 documentos: domínio clínico, regulação de software como dispositivo médico, LGPD e ética em pesquisa, verificação de software clínico, interoperabilidade (FHIR), erros de medicação e uso seguro de IA em saúde. Cada número tem fonte e grau de confiança; o que não foi confirmado fica marcado e não entra.</li>
-<li><b>Plano de desenvolvimento para um agente de IA executar</b>, com 33 requisitos ligados à fonte, à regra e ao teste, 11 regras invioláveis e critérios de quando parar e perguntar.</li>
-<li><b>Decisões registradas com a especialista</b>, com data e identificador. Decisão clínica é dela; decisão técnica é minha.</li>
-<li><b>Revisão do desenho da pesquisa</b>: apontei e corrigi, com base na evidência, fragilidades na validação antes da banca.</li>
-<li><b>Modelo de dados derivado de um caso real</b> desidentificado, sem corrigir valores e com as inconsistências registradas à parte.</li>
-</ul>
+<h2>O que entreguei antes de escrever código</h2>
+<p>Uma base de conhecimento com fonte e grau de confiança, um plano de desenvolvimento rastreável e regras de segurança definidas com a especialista antes de qualquer linha de código. Decisão clínica é dela; decisão técnica é minha. Nenhum dado de paciente e nenhuma decisão clínica automática.</p>
 <blockquote class="quote">Fórmula é código. Número clínico é dado, com fonte. Decisão é do profissional.</blockquote>
-<h2>Regras que o software não pode quebrar</h2>
-<div class="eixos">
-<div><b>IA fora do cálculo</b>Modelo de linguagem nunca calcula dose nem dispara alerta; só redige texto, opcional e desligado por padrão.</div>
-<div><b>Sem valor inventado</b>Dado ausente aparece como "indeterminado", nunca como valor padrão.</div>
-<div><b>Dados em três camadas</b>Teste fictício, demonstração não validada e conteúdo clínico só depois de validado por especialistas.</div>
-<div><b>Privacidade</b>Sem identificação de paciente; enquanto o acesso for aberto, só casos simulados.</div>
-</div>
 <h2>Limites</h2><p>O código ainda não começou: a competência demonstrada aqui é de arquitetura, requisitos, base de conhecimento e governança. O conteúdo clínico é responsabilidade da médica parceira. Pesquisa ainda não publicada; detalhes ficam reservados.</p>
 
 </div></div></section>

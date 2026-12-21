@@ -2,15 +2,9 @@
 
 > Professional website of Kildere Sobral Irineu (João Pessoa, Paraíba, Brazil): systems analyst and applied-AI developer. Diagnoses problems and delivers solutions with AI and data (agents, pipelines, automations, dashboards and systems). Solo developer of systems for public administration in Paraíba, built from regulations. Portuguese original: https://www.kildere.si/llms.txt
 
-## Method (read first)
-
-- [Method in Markdown](https://www.kildere.si/en/method/index.md): Google Apps Script with clasp, Git and AI agents (Claude Code and Codex), with staging and production kept separate
-- [Method in JSON](https://www.kildere.si/en/method/metodo.json): steps, evidence, status of each system and limits
-
 ## Pages
 
 - [Home](https://www.kildere.si/en/)
-- [Development method: Apps Script, clasp, Git and AI agents](https://www.kildere.si/en/skills/#metodo)
 - [Projects](https://www.kildere.si/en/projects/)
 - [Skills](https://www.kildere.si/en/skills/)
 - [About](https://www.kildere.si/en/about/)

@@ -31,18 +31,12 @@
 <span class="badge st-pro">Prototype · to be presented</span>
 <h1 style="max-width:22ch">Portal Gov.PB: government made readable, with sources</h1>
 <p class="lead" style="max-width:60ch">Can questions about the structure and payroll of state government, which now take days, be answered in minutes, with a source?</p>
-<div class="meta"><div><span class=mono>Role</span><span>Method, data and assistant, solo</span></div><div><span class=mono>Stack</span><span>Python · JavaScript · Static HTML</span></div><div><span class=mono>Scale</span><span>22 agencies · 1,798 units · 63 agencies in the payroll</span></div><div><span class=mono>Quality</span><span>0 validation errors · 187 test cases</span></div></div>
+<div class="meta"><div><span class=mono>Role</span><span>Data and assistant, solo</span></div><div><span class=mono>Scale</span><span>22 agencies · 63 agencies in payroll</span></div></div>
 <div class="article">
 <h2>The problem</h2>
 <p>The structure of state government exists in law, but not in a usable format. And the information needed to make staffing decisions is scattered across laws, open data and the Official Gazette: no team can cross-check it all every month.</p>
-<h2>What I did</h2>
-<ul>
-<li><b>Structure from the regulation</b>: 22 agencies and 1,798 units in a common vocabulary of types, with automatic validation and no errors. The method became a skill reusable by AI.</li>
-<li><b>Payroll from open data</b>: 63 agencies and 142,600 employment records, with 12 months of history. Only aggregates are stored, never name, tax ID (CPF) or employee number.</li>
-<li><b>Personnel regulatory base</b> in 373 research batches by job title, backed by 591 official sources.</li>
-<li><b>Portuguese-language assistant without generative AI</b>: answers about structure, payroll and limits with the source of each number, marks as "to be confirmed" whatever has no source, and has 187 test cases.</li>
-<li><b>Isolated lookup by name</b>: password, stated purpose, 30-minute session, lockout after 5 attempts, nothing written to disk and a log of who queried.</li>
-</ul>
+<h2>What I delivered</h2>
+<p>A prototype that organizes the structure of 22 agencies from the laws and gathers the payroll of 63 agencies from open data, with an assistant that answers in Portuguese citing the source and admits when it finds nothing. Aggregated data only; no personal data is stored.</p>
 <blockquote class="quote">AI does not replace the decision-maker: it shortens the path between the question and the answer, and hands over the source to check.</blockquote>
 <h2>How the assistant answers — illustrative example</h2>
 <div class="chat">

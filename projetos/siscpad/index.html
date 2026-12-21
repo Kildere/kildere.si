@@ -31,27 +31,13 @@
 <span class="badge st-uso">Em uso</span>
 <h1 style="max-width:22ch">SisCPAD: gestão documental sem correspondência falsa</h1>
 <p class="lead" style="max-width:60ch">Como construir a tabela de temporalidade de um órgão quando as fontes não conversam e 181 de 208 unidades não responderam?</p>
-<div class="meta"><div><span class=mono>Papel</span><span>Pipeline de dados e aplicação, sozinho</span></div><div><span class=mono>Pilha</span><span>Python · pdfplumber · openpyxl · Apps Script</span></div><div><span class=mono>Escala</span><span>208 unidades · 1.948 tipologias</span></div><div><span class=mono>Qualidade</span><span>13 testes de integridade · 17 arquivos de teste</span></div></div>
+<div class="meta"><div><span class=mono>Papel</span><span>Dados e aplicação, sozinho</span></div><div><span class=mono>Escala</span><span>208 unidades · 1.948 tipologias</span></div></div>
 <div class="article">
 <h2>O problema</h2>
 <p>A Comissão precisava do Plano de Classificação e da Tabela de Temporalidade da Secretaria. As fontes eram um decreto publicado em PDF de duas colunas, planilhas exportadas por unidades diferentes com layouts diferentes e um organograma em que a mesma sigla se repete até 16 vezes. E 181 das 208 unidades não tinham respondido nada; planilha por e-mail não resolvia.</p>
-<h2>O achado que definiu o método</h2>
-<p>A referência externa disponível era de atividade-fim. Mas 94 dos 118 registros internos eram atividade-meio. Cruzar tudo contra ela produziria correspondência falsa, em silêncio, na maioria das linhas. Por isso o cruzamento tem dois eixos.</p>
-<h2>O que eu fiz</h2>
-<ul>
-<li><b>Pipeline em Python</b> que extrai do Diário Oficial 1.948 tipologias, repara o texto quebrado do PDF e deriva a hierarquia do próprio código. Os 44 prazos ilegíveis ficaram marcados com a página, sem chute.</li>
-<li><b>Chave estável</b> para as 208 unidades, gerada por hash, com teste que aborta se houver colisão.</li>
-<li><b>Leitura pelo nome do cabeçalho</b>, não pela posição, para juntar planilhas de cinco formatos diferentes.</li>
-<li><b>13 testes de integridade</b>: se a base não fecha, nada é gravado.</li>
-<li><b>SisCPAD</b>, a aplicação: a unidade com levantamento valida, a sem levantamento preenche, na mesma tela. A Comissão acompanha, cruza e consolida, com 7 perfis e histórico.</li>
-</ul>
+<h2>O que entreguei</h2>
+<p>Um pipeline de dados e uma aplicação para a Comissão: o que as unidades já tinham informado e o que faltava passaram a aparecer no mesmo lugar, com o que não dava para afirmar marcado como pendente. A Comissão acompanha, consolida e decide; a ferramenta nunca presume decisão.</p>
 <blockquote class="quote">Resposta nunca sobrescreve a origem. A ferramenta não presume decisão da Comissão.</blockquote>
-<h2>Dois eixos de cruzamento</h2>
-<div class="eixos">
-<div><b>Atividade-meio</b>Cruzada com o decreto estadual vigente, norma obrigatória para todos os órgãos.</div>
-<div><b>Atividade-fim</b>Cruzada com a referência externa, só como comparação, com grau de correspondência e evidência citada.</div>
-</div>
-<p>O formulário é dirigido por dados: as perguntas vêm de uma aba de configuração, e a Comissão muda o instrumento sem depender do desenvolvedor.</p>
 <h2>Limites</h2><p>Os resultados do cruzamento são preliminares e dependem de deliberação da Comissão e do Arquivo Público. A extração em massa do sistema estadual de documentos não foi automatizada.</p>
 
 </div></div></section>

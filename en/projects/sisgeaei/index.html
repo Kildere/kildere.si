@@ -31,28 +31,13 @@
 <span class="badge st-hml">In staging</span>
 <h1 style="max-width:22ch">SisGEAEI: school meals in a single system</h1>
 <p class="lead" style="max-width:60ch">How do you manage fund transfers and accountability reports for three school meal programs across 602 schools?</p>
-<div class="meta"><div><span class=mono>Role</span><span>Architecture, requirements, code and staging</span></div><div><span class=mono>Stack</span><span>Apps Script · Sheets · Drive · clasp</span></div><div><span class=mono>Scale</span><span>602 schools · 16 regional offices (GREs) · 3 programs</span></div><div><span class=mono>Code</span><span>~43,000 lines · 66 tests · 412 commits</span></div></div>
+<div class="meta"><div><span class=mono>Role</span><span>Requirements, architecture and development, solo</span></div><div><span class=mono>Scale</span><span>602 schools · 16 regional offices (GREs) · 3 programs</span></div></div>
 <div class="article">
 <h2>The problem</h2>
 <p>Each program has its own calculation formula, documents, deadlines and criteria, set by federal and state regulations that change. Management happened in parallel spreadsheets, and a doubt about interpretation could change the amount of an installment or the way an accountability report was checked.</p>
-<h2>What I did</h2>
-<p>I interviewed the managers, compared the regulations and turned the legislation into calculation engines per program, access roles by job and scope, and validation workflows. Each manager decision is recorded with a justification and an identifier, so that a rule change points to the affected requirement and test.</p>
+<h2>What I delivered</h2>
+<p>A single system for the three programs: transfers, school councils, accountability and certificates in one place, with each calculation rule tied to the regulation behind it and each manager decision recorded with its justification. I built it alone, from requirements with the managers to staging.</p>
 <blockquote class="quote">Public service must be readable by people — and operable by AI.</blockquote>
-<h2>Inside the solution</h2>
-<ul>
-<li>An Apps Script Web App with a single data-access layer, locks on financial operations and atomic versioning of installments.</li>
-<li>A single codebase sent to two projects, staging and production, with publishing that requires a clean Git state, a backup and human confirmation.</li>
-<li>Node tests that simulate Apps Script, including failures and operation rollbacks.</li>
-<li>Document capture by phone via QR code, with PDF generation.</li>
-<li>AI agents in development, one as architecture reviewer and the other as executor, governed by their own execution manual.</li>
-</ul>
-<h2>From regulation to test — fictional example</h2>
-<div class="steps hot">
-<div><b>Rule</b><br>The accountability report is due by the 10th business day.</div>
-<div><b>Decision D-014</b><br>Counted from the credit to the school's account. Justification recorded.</div>
-<div><b>Requirement R-031</b><br>The system calculates the deadline from the credit date.</div>
-<div><b>Test</b><br>Credit on Mar 3 → deadline Mar 17, no holidays.</div>
-</div><p class="note">Illustrative example; it does not reproduce internal documents.</p>
 <h2>Limits</h2><p>In staging, with go-live conditioned on a dedicated acceptance stage. AI-assisted analysis of accountability reports is designed, not deployed.</p>
 <p class="note">Public account: <a href="https://www.linkedin.com/pulse/o-servi%C3%A7o-p%C3%BAblico-precisa-ser-leg%C3%ADvel-para-pessoas-e-oper%C3%A1vel-irineu-n5vxe/">article about SisGEAEI</a>,</p>
 </div></div></section>

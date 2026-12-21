@@ -31,31 +31,15 @@
 <span class="badge st-uso">Executado</span>
 <h1 style="max-width:22ch">Triagem de recursos escolares</h1>
 <p class="lead" style="max-width:60ch">Como separar os recursos que ainda precisam de conferência?</p>
-<div class="meta"><div><span class=mono>Papel</span><span>Desenvolvimento do script</span></div><div><span class=mono>Pilha</span><span>Python · pandas · openpyxl</span></div><div><span class=mono>Escala</span><span>5 mil+ recursos · 16 GREs</span></div><div><span class=mono>Decisão</span><span>Analistas da equipe</span></div></div>
+<div class="meta"><div><span class=mono>Papel</span><span>Desenvolvimento da rotina</span></div><div><span class=mono>Escala</span><span>5 mil+ recursos · 16 GREs</span></div><div><span class=mono>Decisão</span><span>Analistas da equipe</span></div></div>
 <div class="article">
 <h2>O problema</h2>
 <p>Os pedidos vinham das 16 Gerências Regionais. Para analisar cada um, a equipe comparava relatórios com o Censo Escolar, e diferenças na escrita dos nomes das escolas — abreviações, acentos, maiúsculas — travavam o cruzamento.</p>
-<h2>O que eu fiz</h2>
-<p>Um script em Python que padroniza os nomes, localiza as correspondências e gera arquivos separados: o que foi encontrado e o que exige conferência. Cada execução registra o que foi processado. Em uma das medições, um lote de cerca de 100 recursos levou 30 minutos.</p>
+<h2>O que entreguei</h2>
+<p>Uma automação que separa o que já tem correspondência do que exige conferência, deixando para o analista os casos que pedem decisão. Em uma das medições, um lote de cerca de 100 recursos levou 30 minutos.</p>
 <blockquote class="quote">A automação separa. Quem decide continua sendo o analista.</blockquote>
-
 <h2>Limites</h2><p>Não há medição de taxa de acerto nem comparação formal com o tempo manual. Tratado significa organizado para análise; a decisão foi dos analistas.</p>
 <p class="note">Relato público: <a href="https://www.linkedin.com/feed/update/urn:li:activity:7469083304886153216/">relato no LinkedIn</a>.</p>
-</div></div></section>
-<section class="soft"><div class="wrap"><h2>Veja a lógica funcionando</h2>
-<p class="lead">A triagem de recursos padroniza a escrita dos nomes antes de cruzar. Edite a lista e veja o que é encontrado e o que vai para o analista.</p>
-<div class="lab" style="margin-top:24px">
-<div><label for="demo-entrada">Nomes como chegam das regionais</label>
-<textarea id="demo-entrada" spellcheck="false">E.E. Ipê Amarelo
-Esc. Est. Sol Nascente
-ECIT Serra Branca
-Escola Estadual José de Alencar
-Escola Mar Azul
-ECI Vale do Sabugi</textarea>
-<button id="demo-rodar" type="button">Fazer a triagem</button>
-<p class="note">Dados fictícios. A demonstração roda no seu navegador e não envia nada.</p></div>
-<div class="demo" aria-live="polite"><table><thead><tr><th>Entrada e chave padronizada</th><th>Censo Escolar</th><th>Triagem</th></tr></thead>
-<tbody id="demo-saida"></tbody></table><p class="res" id="demo-resumo"></p></div>
 </div></div></section>
 <section style="padding-top:0"><div class="wrap"><div class="next article"><a href="../">← Todos os projetos</a><a href="../ia-nativa/">Próximo: IA nativa para uma empresa de setor regulado →</a></div></div></section>
 </main>
@@ -71,6 +55,5 @@ ECI Vale do Sabugi</textarea>
 </div>
 <div class="foot-bar"><span>© 2026 Kildere Sobral Irineu · João Pessoa · Paraíba · Brasil</span><a href="#conteudo">Voltar ao topo ↑</a></div>
 </div></footer>
-<script src="../../assets/demo.js?v=45"></script>
 </body>
 </html>

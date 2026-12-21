@@ -31,22 +31,12 @@
 <span class="badge st-pro">Pronto para demonstração</span>
 <h1 style="max-width:22ch">SisPAFIR: de uma lei nova a um sistema financeiro</h1>
 <p class="lead" style="max-width:60ch">Como fazer 16 regionais gerirem dinheiro próprio desde o primeiro repasse, antes de existir regulamento?</p>
-<div class="meta"><div><span class=mono>Papel</span><span>Leitura da norma, planejamento e código</span></div><div><span class=mono>Pilha</span><span>Apps Script · Sheets · clasp</span></div><div><span class=mono>Escala</span><span>16 GREs · 7 perfis · 23 abas</span></div><div><span class=mono>Qualidade</span><span>41 testes · manual de 20 capítulos</span></div></div>
+<div class="meta"><div><span class=mono>Papel</span><span>Leitura da norma, planejamento e desenvolvimento</span></div><div><span class=mono>Escala</span><span>16 GREs</span></div></div>
 <div class="article">
 <h2>O problema</h2>
 <p>Uma lei aprovada em regime de urgência passou a permitir que as Gerências Regionais recebam e gastem recursos diretamente, por meio de associações, com plano de aplicação, lista de despesas permitidas e vedadas e prestação de contas. Equipes que nunca administraram dinheiro próprio, regras novas e nenhum regulamento ainda.</p>
-<h2>O que eu fiz</h2>
-<p>Tratei o texto do projeto de lei e escrevi o planejamento completo: cada artigo virou regra de negócio, mecanismo de imposição e módulo. Apontei sete riscos na própria norma, como o regime de compras da associação privada e a mistura de custeio e capital. O que a lei ainda não define virou parâmetro, para o regulamento entrar sem reescrever o sistema.</p>
-<h2>A lei cumprida por código</h2>
-<ul>
-<li>Associação sem credenciamento ou com certidão vencida não recebe repasse.</li>
-<li>Sem plano de aplicação aprovado, não se lança despesa.</li>
-<li>Despesa fora das categorias permitidas, ou vedada, é recusada.</li>
-<li>Prestação de contas incompleta não é enviada.</li>
-<li>Cada etapa só avança na ordem prevista e pelo perfil autorizado.</li>
-</ul>
-<h2>Rateio auditável</h2>
-<p>O cálculo da divisão entre as regionais usa pesos por critério, piso opcional e simulação "e se", e cada repasse guarda a memória de cálculo que o gerou.</p>
+<h2>O que entreguei</h2>
+<p>No dia em que a lei foi aprovada, tratei o texto e escrevi o planejamento do sistema. Em cerca de uma semana havia um sistema funcionando com dados fictícios, apresentado ao Secretário: a lei aplicada por regra, com o histórico de cada repasse. O que a lei ainda não define ficou como parâmetro, para o regulamento entrar sem reescrever o sistema.</p>
 <h2>Linha do tempo</h2>
 <ul class="tl">
 <li><span class="ano">Dia 0</span><b>Lei aprovada na Assembleia</b>Texto tratado e planejamento do sistema escrito no mesmo dia.</li>
@@ -55,7 +45,7 @@
 <li><span class="ano">Dia 7</span><b>Relatório de pendências</b>O que depende do sistema e o que depende de governança.</li>
 <li class="g"><span class="ano">Depois</span><b>Apoio às regionais</b>Modelos de estatuto e de ata para criar as associações.</li>
 </ul>
-<h2>Limites</h2><p>Dados fictícios: aguarda a sanção da lei, o regulamento e decisões de negócio. A versão para produção, com Django, PostgreSQL e login próprio, está projetada, não construída.</p>
+<h2>Limites</h2><p>Dados fictícios: aguarda a sanção da lei, o regulamento e decisões de negócio. A versão para produção está projetada, não construída.</p>
 
 </div></div></section>
 

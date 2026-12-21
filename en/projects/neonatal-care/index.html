@@ -31,26 +31,13 @@
 <span class="badge st-est">In planning · research partnership</span>
 <h1 style="max-width:22ch">Neonatal care assistant: safety before code</h1>
 <p class="lead" style="max-width:60ch">How do you design software for a neonatal ICU where a wrong number can cause harm?</p>
-<div class="meta"><div><span class=mono>Role</span><span>Developer of the system; clinical content by the physician</span></div><div><span class=mono>Phase</span><span>Knowledge base and plan ready</span></div><div><span class=mono>Basis</span><span>26 documents with source and confidence level</span></div><div><span class=mono>Plan</span><span>33 requirements · 11 inviolable rules</span></div></div>
+<div class="meta"><div><span class=mono>Role</span><span>Developer of the system; clinical content by the physician</span></div><div><span class=mono>Phase</span><span>Requirements and architecture ready; code not started</span></div></div>
 <div class="article">
 <h2>The problem</h2>
 <p>In the neonatal ICU, frequent calculations, deadlines and scattered information cause errors and consume the team's time, and dosing errors are the most common. Software for this setting is only acceptable if it is transparent, traceable and never decides in place of the professional.</p>
-<h2>What I did before writing code</h2>
-<ul>
-<li><b>Knowledge base</b> across 26 documents: the clinical domain, regulation of software as a medical device, LGPD and research ethics, clinical software verification, interoperability (FHIR), medication errors and safe use of AI in healthcare. Every number has a source and a confidence level; whatever was not confirmed is flagged and left out.</li>
-<li><b>A development plan for an AI agent to execute</b>, with 33 requirements linked to the source, the rule and the test, 11 inviolable rules and criteria for when to stop and ask.</li>
-<li><b>Decisions recorded with the specialist</b>, with date and identifier. The clinical decision is hers; the technical decision is mine.</li>
-<li><b>Review of the research design</b>: I identified and corrected, based on evidence, weaknesses in the validation before the review panel.</li>
-<li><b>Data model derived from a real case</b> de-identified, with no values corrected and the inconsistencies recorded separately.</li>
-</ul>
+<h2>What I delivered before writing code</h2>
+<p>A knowledge base with sources and confidence levels, a traceable development plan and safety rules defined with the specialist before any line of code. Clinical decisions are hers; technical decisions are mine. No patient data and no automated clinical decisions.</p>
 <blockquote class="quote">A formula is code. A clinical number is data, with a source. The decision belongs to the professional.</blockquote>
-<h2>Rules the software cannot break</h2>
-<div class="eixos">
-<div><b>AI kept out of the calculation</b>A language model never calculates a dose or triggers an alert; it only drafts text, optional and off by default.</div>
-<div><b>No invented values</b>Missing data appears as "undetermined", never as a default value.</div>
-<div><b>Data in three layers</b>Fictional test, unvalidated demo, and clinical content only after validation by specialists.</div>
-<div><b>Privacy</b>No patient identification; while access is open, simulated cases only.</div>
-</div>
 <h2>Limits</h2><p>Coding has not started: the skill shown here is architecture, requirements, knowledge base and governance. The clinical content is the responsibility of the partner physician. Research not yet published; details are withheld.</p>
 
 </div></div></section>

@@ -31,18 +31,12 @@
 <span class="badge st-pro">Protótipo · será apresentado</span>
 <h1 style="max-width:22ch">Portal Gov.PB: o Estado legível, com fonte</h1>
 <p class="lead" style="max-width:60ch">Dá para responder em minutos, com fonte, perguntas sobre a estrutura e a folha do Estado que hoje levam dias?</p>
-<div class="meta"><div><span class=mono>Papel</span><span>Método, dados e assistente, sozinho</span></div><div><span class=mono>Pilha</span><span>Python · JavaScript · HTML estático</span></div><div><span class=mono>Escala</span><span>22 órgãos · 1.798 unidades · 63 órgãos na folha</span></div><div><span class=mono>Qualidade</span><span>0 erros de validação · 187 casos de teste</span></div></div>
+<div class="meta"><div><span class=mono>Papel</span><span>Dados e assistente, sozinho</span></div><div><span class=mono>Escala</span><span>22 órgãos · 63 órgãos na folha</span></div></div>
 <div class="article">
 <h2>O problema</h2>
 <p>A estrutura do Estado existe em lei, mas não em formato utilizável. E as informações para decidir sobre pessoal estão espalhadas entre leis, dados abertos e Diário Oficial: nenhuma equipe consegue cruzá-las inteiras todo mês.</p>
-<h2>O que eu fiz</h2>
-<ul>
-<li><b>Estrutura a partir da norma</b>: 22 órgãos e 1.798 unidades em um vocabulário comum de tipos, com validação automática sem erros. O método virou skill reutilizável por IA.</li>
-<li><b>Folha pelos dados abertos</b>: 63 órgãos e 142,6 mil vínculos, com 12 meses de histórico. Só agregados são guardados, nunca nome, CPF ou matrícula.</li>
-<li><b>Base normativa de pessoal</b> em 373 lotes de pesquisa por cargo, apoiados em 591 fontes oficiais.</li>
-<li><b>Assistente em português sem IA generativa</b>: responde sobre estrutura, folha e limites com a fonte de cada número, marca "a confirmar" o que não tem fonte e tem 187 casos de teste.</li>
-<li><b>Consulta por nome isolada</b>: senha, finalidade declarada, sessão de 30 minutos, bloqueio após 5 tentativas, nada gravado em disco e registro de quem consultou.</li>
-</ul>
+<h2>O que entreguei</h2>
+<p>Um protótipo que organiza a estrutura de 22 órgãos a partir das leis e reúne a folha de 63 órgãos dos dados abertos, com um assistente que responde em português citando a fonte e admite quando não encontra. Só dados agregados; nenhum dado pessoal é guardado.</p>
 <blockquote class="quote">A IA não substitui quem decide: encurta o caminho entre a pergunta e a resposta, e entrega a fonte para conferir.</blockquote>
 <h2>Como o assistente responde — exemplo ilustrativo</h2>
 <div class="chat">

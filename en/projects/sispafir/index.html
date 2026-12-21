@@ -31,22 +31,12 @@
 <span class="badge st-pro">Ready for demo</span>
 <h1 style="max-width:22ch">SisPAFIR: from a new law to a financial system</h1>
 <p class="lead" style="max-width:60ch">How do you get 16 regional offices to manage their own money from the first transfer, before any regulation exists?</p>
-<div class="meta"><div><span class=mono>Role</span><span>Reading the regulation, planning and code</span></div><div><span class=mono>Stack</span><span>Apps Script · Sheets · clasp</span></div><div><span class=mono>Scale</span><span>16 regional offices (GREs) · 7 roles · 23 tabs</span></div><div><span class=mono>Quality</span><span>41 tests · 20-chapter manual</span></div></div>
+<div class="meta"><div><span class=mono>Role</span><span>Reading the law, planning and development</span></div><div><span class=mono>Scale</span><span>16 regional offices</span></div></div>
 <div class="article">
 <h2>The problem</h2>
 <p>A law passed under urgency now allows the Regional Education Offices to receive and spend funds directly, through associations, with a spending plan, a list of permitted and prohibited expenses and accountability reports. Teams that have never managed their own money, new rules and no regulation yet.</p>
-<h2>What I did</h2>
-<p>I processed the text of the bill and wrote the full plan: each article became a business rule, an enforcement mechanism and a module. I flagged seven risks in the regulation itself, such as the procurement regime of a private association and the mixing of operating and capital spending. What the law does not yet define became a parameter, so the regulation can be added without rewriting the system.</p>
-<h2>The law enforced by code</h2>
-<ul>
-<li>An association without accreditation, or with an expired certificate, receives no transfer.</li>
-<li>Without an approved spending plan, no expense can be posted.</li>
-<li>An expense outside the permitted categories, or a prohibited one, is rejected.</li>
-<li>An incomplete accountability report is not submitted.</li>
-<li>Each step advances only in the prescribed order and by the authorized role.</li>
-</ul>
-<h2>Auditable allocation</h2>
-<p>The calculation that splits funds among the regional offices uses weights per criterion, an optional floor and "what if" simulation, and each transfer keeps the calculation record that produced it.</p>
+<h2>What I delivered</h2>
+<p>On the day the law was approved, I processed the text and wrote the system plan. About a week later a working system with fictional data was presented to the Secretary: the law applied as rules, with the history of each transfer. What the law does not yet define was left as a parameter, so the regulation can come in without rewriting the system.</p>
 <h2>Timeline</h2>
 <ul class="tl">
 <li><span class="ano">Day 0</span><b>Law approved by the State Legislature</b>Text processed and the system plan written on the same day.</li>
@@ -55,7 +45,7 @@
 <li><span class="ano">Day 7</span><b>Pending-items report</b>What depends on the system and what depends on governance.</li>
 <li class="g"><span class="ano">Afterwards</span><b>Support for the regional offices</b>Templates for bylaws and minutes to set up the associations.</li>
 </ul>
-<h2>Limits</h2><p>Fictional data: awaiting the law's sanction, its regulation and business decisions. The production version, with Django, PostgreSQL and its own login, is designed, not built.</p>
+<h2>Limits</h2><p>Fictional data: it awaits the law's enactment, the regulation and business decisions. The production version is designed, not built.</p>
 
 </div></div></section>
 
